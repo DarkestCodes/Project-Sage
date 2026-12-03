@@ -1,0 +1,15 @@
+// Disclaimer!
+start:
+    mov SAX, 10
+    mov SBX, 6
+
+    add SAX, SBX
+
+    mov SBX, 2
+    div SAX, SBX
+
+    mov SBX, 16
+    mult SAX, SBX
+
+    mov SBX, -120
+    sub SAX, SBX

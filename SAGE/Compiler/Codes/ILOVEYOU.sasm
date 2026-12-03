@@ -1,0 +1,111 @@
+// I Love You Program!
+start:
+// I
+    mov S1, 1
+    mov S3, 73
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
+
+// Space
+    mov S1, 1
+    mov S3, 32
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
+
+// L
+    mov S1, 1
+    mov S3, 76
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
+
+// O
+    mov S1, 1
+    mov S3, 79
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
+
+// V
+    mov S1, 1
+    mov S3, 86
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
+
+// E
+    mov S1, 1
+    mov S3, 69
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
+
+// Space
+    mov S1, 1
+    mov S3, 32
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
+
+// Y
+    mov S1, 1
+    mov S3, 89
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
+
+// O
+    mov S1, 1
+    mov S3, 79
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
+
+// U
+    mov S1, 1
+    mov S3, 85
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
+
+// !
+    mov S1, 1
+    mov S3, 33
+
+    mov SAX, 0x3    // Set OP Code to 3
+    mov SBX, S1     // Set First Argument to Value S1
+    mov SDX, S3      // Set Third Argument to S3
+
+    call            // Execute Instruction 
