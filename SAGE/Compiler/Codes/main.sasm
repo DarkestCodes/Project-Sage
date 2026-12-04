@@ -8,7 +8,7 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 
 
 // Space
     mov S1, 1
@@ -18,7 +18,7 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 
 
 // L
     mov S1, 1
@@ -28,7 +28,7 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 
 
 // O
     mov S1, 1
@@ -38,7 +38,7 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 
 
 // V
     mov S1, 1
@@ -48,7 +48,7 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 
 
 // E
     mov S1, 1
@@ -58,7 +58,7 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 
 
 // Space
     mov S1, 1
@@ -68,7 +68,7 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 
 
 // Y
     mov S1, 1
@@ -78,7 +78,7 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 
 
 // O
     mov S1, 1
@@ -88,7 +88,7 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 
 
 // U
     mov S1, 1
@@ -98,7 +98,7 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 
 
 // !
     mov S1, 1
@@ -108,4 +108,4 @@ start:
     mov SBX, S1     // Set First Argument to Value S1
     mov SDX, S3      // Set Third Argument to S3
 
-    call            // Execute Instruction 
+    sysc            // Execute Instruction 

@@ -9,7 +9,7 @@ start:
 
     mov SAX, 0x3
 
-    call
+    sysc
     
     shr SDX, 2
 
@@ -19,5 +19,5 @@ start:
 
     mov SAX, 0x3
 
-    call
+    sysc
     
