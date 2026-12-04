@@ -8,8 +8,8 @@ Credits:
 * Instructions
 "All instruction usages are shown below" 
 "this '(0)' argument means that the instruction does not take any arguments"
-"this '($value)' argument means that the instruction does takes $value arguments"
-"this '(0/$value)' argument means that the instruction does takes any arguments between 0 and the $value"
+"this '($value)' argument means that the instruction does only take $value arguments"
+"this '(0/$value)' argument means that the instruction does only take any arguments between 0 and the $value"
 
 R1  = First Register Argument            // Any returned values will be stored in R1
 R2  = Second Register Argument          // The value of the register is extracted and pushed to memory
@@ -18,7 +18,40 @@ Val = Hexadecimal/binary/Decimal Value // This is hardcoded value that is also p
 
 // Zero Argument Instructions
 
+* Sysc
+-> sysc (0)        // Calls to execute opcode in SAX 
+
+start:
+    mov SAX, 0x3   // Set OP Code to 3
+    
+    mov SBX, 1     // Set First Argument
+    mov SCX, 10    // Set Second Argument
+    mov SDX, 65    // Set Third Argument
+
+    sysc           // Execute Instruction 
+
+__END__ 
+
 - rset (0) -> rset                      // Resets all registers to 0
+
+
+
+
+// Single Argument Instruction
+
+* Call (1/1)
+-> call FunctionName (1/1) // Calls Function (Not Implemented Yet!)
+
+func:            // Function name
+    mov SAX, 10
+
+start:         // Main entry
+    call func // Calls func
+
+__END__
+
+
+
 
 // Two Argument Instructions
 
@@ -34,26 +67,7 @@ Val = Hexadecimal/binary/Decimal Value // This is hardcoded value that is also p
 - shl (2/2) -> shl   R1, R2/Val         // Shifts        R1 left by R2/Val 
 - shr (2/2) -> shr   R1, R2/Val         // Shifts        R1 right by R2/Val 
 
-// Single/Zero Argument Instructions
-
-* Call (0/1)
--> call              (0/1) // Calls to execute opcode in SAX 
-start:
-    mov SAX, 0x3    // Set OP Code to 3
-    
-    mov SBX, 1     // Set First Argument
-    mov SCX, 10    // Set Second Argument
-    mov SDX, 65    // Set Third Argument
-
-    call            // Execute Instruction 
 
 
-
--> call FunctionName (1/1) // Calls Function (Not Complete!)
-func:
-    mov SAX, 10
-
-start:
-    call func
 
 

@@ -30,7 +30,7 @@ static const RegisterEntry REGISTERS[] = {
 };
 
 static const char *const OPCODE_LIST[] = {
-    "rset", "call"
+    "rset", "sysc"
 };
 
 // Add functions to call !
@@ -64,7 +64,7 @@ enum {
 
     // Zero Argument    
     RESET,
-    CALL,
+    SYSC,
 
     // Bitwise operations
     SHL,

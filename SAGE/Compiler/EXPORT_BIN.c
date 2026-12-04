@@ -139,8 +139,8 @@ int CompileInstruction(FILE *out_fp, const char *op, const char *reg, const char
     } else if (strcmp(op, "rset") == 0) {
         inst = RESET;
 
-    } else if (strcmp(op, "call") == 0) {
-        inst = CALL;
+    } else if (strcmp(op, "sysc") == 0) {
+        inst = SYSC;
     } else if (strcmp(op, "shl") == 0) {
         inst = SHL;
     } else if (strcmp(op, "shr") == 0) {
