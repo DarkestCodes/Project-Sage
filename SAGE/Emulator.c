@@ -13,7 +13,7 @@ uint8_t is_signed(uint8_t ValueType, uint8_t id) {
     }
 }
 
-int check_register(CPU *sage, uint8_t id) {
+int check_register(uint8_t id) {
     if (id >= TOTAL_REGISTERS) {
         printf("[**] Invalid register ID %u in Mov\n", id);
         return 0;
@@ -48,7 +48,7 @@ void Print(MEM *memory, CPU *sage) {
 }
 
 void Add(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
-    if (!check_register(sage, id)) return;
+    if (!check_register(id)) return;
     if (!check_memory(sage, 3)) return;
 
 
@@ -67,7 +67,7 @@ void Add(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
 }
 
 void Sub(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
-    if (!check_register(sage, id)) return;
+    if (!check_register(id)) return;
     if (!check_memory(sage, 3)) return;
 
 
@@ -85,7 +85,7 @@ void Sub(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
 }
 
 void Mult(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
-    if (!check_register(sage, id)) return;
+    if (!check_register(id)) return;
     if (!check_memory(sage, 3)) return;
 
 
@@ -104,7 +104,7 @@ void Mult(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) 
 }
 
 void Div(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
-    if (!check_register(sage, id)) return;
+    if (!check_register(id)) return;
     if (!check_memory(sage, 3)) return;
 
 
@@ -167,7 +167,7 @@ void Jnz(MEM *memory, CPU *sage, uint32_t target) {
 }
 
 void Mov(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
-    if (!check_register(sage, id)) return;
+    if (!check_register(id)) return;
     if (!check_memory(sage, 3)) return;
 
     uint32_t write_ptr = sage->IP;
@@ -189,7 +189,7 @@ void Reset(MEM *memory, CPU *sage) {
 }
 
 void Shl(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
-    if (!check_register(sage, id)) return;
+    if (!check_register(id)) return;
     if (!check_memory(sage, 3)) return;
 
     uint32_t write_ptr = sage->IP;
@@ -207,7 +207,7 @@ void Shl(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
 }
 
 void Shr(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
-    if (!check_register(sage, id)) return;
+    if (!check_register(id)) return;
     if (!check_memory(sage, 3)) return;
 
     uint32_t write_ptr = sage->IP;
@@ -223,7 +223,6 @@ void Shr(MEM *memory, CPU *sage, uint8_t id, uint8_t ValueType, uint8_t value) {
 
     Clock(sage, memory);
 }
-
 
 
 void SysCall(MEM *mem, CPU *cpu) {
@@ -273,7 +272,6 @@ void execute_instruction(MEM *mem, CPU *cpu, uint8_t op, uint8_t InstructionType
         case 0x00:
             break;
 
-
     // Add
         case ADD:
             Add(mem, cpu, arg1, v_arg2, value);
@@ -309,13 +307,9 @@ void execute_instruction(MEM *mem, CPU *cpu, uint8_t op, uint8_t InstructionType
             Reset(mem, cpu);
             break;
 
-    // CALL
-        case CALL:
-            if (InstructionType == ZeroArgumentValue){
-                SysCall(mem, cpu);
-            } else {
-                // Call();
-            }
+    // SYS CALL
+        case SYSC:
+            SysCall(mem, cpu);
             break;
 
 // Bitwise Operations

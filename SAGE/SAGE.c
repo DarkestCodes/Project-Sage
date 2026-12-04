@@ -129,7 +129,8 @@ void printChar(CPU *cpu, MEM *mem) {
 void TriggerSevereFault(CPU *cpu, MEM *mem) {
     reboot(cpu, mem);
     printf("\n[I] CPU Crashed - Failed To Recover! [Severe Fault]\n");
-    Kill(cpu, mem);
+    free(cpu);
+    free(mem);
     printf("\n\nHelp? Please check the console for any High/Severe Critical Errors. High & Severe Critical Errors can lead to CPU Crash!");
     exit(EXIT_FAILURE);
 }
